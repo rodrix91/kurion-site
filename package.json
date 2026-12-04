@@ -1,0 +1,17 @@
+{
+  "name": "kurion-site",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.2"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node scripts/check.mjs",
+    "assets": "node scripts/assets.mjs"
+  },
+  "description": "Kurion institutional site"
+}
